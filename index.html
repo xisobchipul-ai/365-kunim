@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f3eb">
+  <title>365 kunim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="brand">
+    <span class="book-icon">📖</span>
+    <div>
+      <h1>365 kunim</h1>
+      <p>Har kun — bir xotira</p>
+    </div>
+  </div>
+  <span class="year-badge" id="headerYear"></span>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <p class="small-label">SHAXSIY KUNDALIGINGIZ</p>
+    <h2>Hayotingizni yozib boring.</h2>
+    <p>Bugungi kuningiz ertangi xotirangizga aylansin.</p>
+  </section>
+
+  <section class="date-card">
+    <div>
+      <p class="small-label">BUGUNGI SANA</p>
+      <h2 id="todayDate">Sana</h2>
+      <p id="todayDay"></p>
+    </div>
+    <div class="date-icon">🗓️</div>
+  </section>
+
+  <section class="editor-card">
+    <div class="section-heading">
+      <div>
+        <p class="small-label">MENING KUNDALIGIM</p>
+        <h2>Bugun nimalar bo‘ldi?</h2>
+      </div>
+      <span class="pen-icon">✍️</span>
+    </div>
+
+    <label for="entryDate">Yozuv sanasi</label>
+    <input type="date" id="entryDate">
+
+    <label for="entryTitle">Sarlavha</label>
+    <input type="text" id="entryTitle"
+      placeholder="Bugungi kunim...">
+
+    <label for="entryText">Bugungi fikrlaringiz</label>
+    <textarea id="entryText" rows="9"
+      placeholder="Bugun nimalar bo‘ldi? Nimalarni his qildingiz?"></textarea>
+
+    <div class="editor-footer">
+      <span id="wordCount">0 ta so‘z</span>
+      <span id="saveStatus">Hali saqlanmagan</span>
+    </div>
+
+    <button class="save-button" id="saveButton">
+      💾 Yozuvni saqlash
+    </button>
+
+    <button class="clear-button" id="clearButton">
+      Tozalash
+    </button>
+  </section>
+
+  <section class="stats">
+    <div class="stat-card">
+      <span>📝</span>
+      <strong id="totalEntries">0</strong>
+      <p>Yozilgan kunlar</p>
+    </div>
+    <div class="stat-card">
+      <span>📚</span>
+      <strong id="totalWords">0</strong>
+      <p>Jami so‘zlar</p>
+    </div>
+  </section>
+
+  <section class="history-card">
+    <div class="section-heading">
+      <div>
+        <p class="small-label">XOTIRALAR</p>
+        <h2>Oldingi yozuvlar</h2>
+      </div>
+      <span>📔</span>
+    </div>
+    <div id="entriesList">
+      <p class="empty-message">Hozircha yozuvlar yo‘q.</p>
+    </div>
+  </section>
+
+  <section class="report-card">
+    <p class="small-label">YIL YAKUNI</p>
+    <h2>Yillik hisobot 📊</h2>
+    <p>Bir yil davomida yozgan xotiralaringizni jamlang.</p>
+    <button id="reportButton" class="report-button">
+      Hisobotni ko‘rish
+    </button>
+    <div id="reportResult" class="report-result" hidden></div>
+  </section>
+
+  <section class="backup-card">
+    <h3>🔐 Xotiralaringiz xavfsizligi</h3>
+    <p>Yozuvlaringiz hozircha ushbu telefon brauzerida saqlanadi.</p>
+    <button id="exportButton" class="export-button">
+      Zaxira nusxasini yuklab olish
+    </button>
+  </section>
+
+</main>
+
+<footer>
+  <p>365 kunim 📖</p>
+  <span>Har bir kunning o‘z hikoyasi bor.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<script type="module" src="firebase.js"></script>
